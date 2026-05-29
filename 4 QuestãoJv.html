@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Questão 04 - Conversor Escolhido</title>
+</head>
+<body>
+    <h1>Conversor de Temperatura Personalizado</h1>
+    <script>
+        let temp = parseFloat(prompt("Digite a temperatura de origem:"));
+        let tipo = prompt("Para qual unidade deseja converter? Digite C para Celsius ou F para Fahrenheit:").toUpperCase();
+
+        if (tipo === "F") {
+            let f = (temp * 9 / 5) + 32;
+            alert("Resultado da conversão: " + f + " °F");
+        } else if (tipo === "C") {
+            let c = (temp - 32) * 5 / 9;
+            alert("Resultado da conversão: " + c + " °C");
+        } else {
+            alert("Opção inválida! Digite apenas C ou F.");
+        }
+    </script>
+</body>
+</html>

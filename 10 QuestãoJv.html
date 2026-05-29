@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Questão 10 - Estatísticas de Números</title>
+</head>
+<body>
+    <h1>Análise de Números Inteiros</h1>
+    <script>
+        let soma = 0;
+        let contador = 0;
+        let maior = null;
+        let menor = null;
+
+        while (true) {
+            let num = parseInt(prompt("Digite um número inteiro (Digite 0 para parar):"));
+            if (num === 0) break; 
+            
+            soma += num;
+            
+            if (contador === 0) {
+                maior = num;
+                menor = num;
+            } else {
+                if (num > maior) maior = num;
+                if (num < menor) menor = num;
+            }
+            
+            contador++;
+        }
+
+        if (contador > 0) {
+            let media = soma / contador;
+            let res = "--- Resultados ---\n" +
+                      "Soma: " + soma + "\n" +
+                      "Média: " + media.toFixed(2) + "\n" +
+                      "Maior número: " + maior + "\n" +
+                      "Menor número: " + menor;
+            
+            alert(res);
+            console.log(res);
+        } else {
+            alert("Nenhum número válido foi digitado.");
+        }
+    </script>
+</body>
+</html>
